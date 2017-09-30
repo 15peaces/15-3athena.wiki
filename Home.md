@@ -8,7 +8,7 @@ Note: This project emu uses pre-renewal (classic) game mechanics.
 
 ## Getting Started
 
-* Installation instructions
+* [[Installation]] instructions
 * Connecting & Starting 15-3athena
 
 ## Configure your Server
