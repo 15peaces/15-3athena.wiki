@@ -9,8 +9,7 @@ Note: This project emu uses pre-renewal (classic) game mechanics.
 ## Getting Started
 
 * Installation instructions
-* Compiling on your OS
-* Connecting & Starting rAthena
+* Connecting & Starting 15-3athena
 
 ## Configure your Server
 
